@@ -1,0 +1,133 @@
+/* ==================== HERO (Hero.jsx) ==================== */
+#hero {
+  padding: 0;
+  margin: 0;
+  background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 80vh;
+  overflow: hidden;
+}
+
+.hero-carousel-container {
+  max-width: 100%;
+  margin: 0;
+  text-align: center;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-carousel-container h2 {
+  margin-bottom: 3rem;
+  font-size: 2.5em;
+  color: var(--text-light);
+}
+
+.hero-carousel-wrapper {
+  position: relative;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero-carousel {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transition: transform 0.8s ease-in-out;
+}
+
+.hero-carousel-card {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+  background-color: var(--secondary-color);
+}
+
+.hero-carousel-left {
+  margin-left: 7.5%;
+  width: 45%;
+  text-shadow: 3px 3px 5px rgba(0, 0, 0);
+  z-index: 3;
+  color: white;
+}
+
+.hero-carousel-left h2 {
+  color: white;
+  font-size: 2.5rem;
+  font-weight: 900;
+}
+
+.hero-carousel-tagline {
+  font-weight: 900;
+  word-spacing: 4px;
+  letter-spacing: 3px;
+  font-size: 1.25rem;
+}
+
+.hero-carousel-subtitle {
+  font-weight: 900;
+  font-size: 1rem;
+  word-spacing: 3px;
+  letter-spacing: 2px;
+}
+
+.hero-carousel-card.active {
+  transform: translateX(0);
+  position: relative;
+  left: auto;
+  top: auto;
+}
+
+.hero-carousel-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  filter: brightness(0.75);
+  object-fit: cover;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.hero-carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  background-color: rgba(255, 255, 255, 0.9);
+  border: 2px solid var(--primary-color);
+  color: var(--primary-color);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 1.5em;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.hero-carousel-btn:hover {
+  background-color: var(--primary-color);
+  color: white;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.hero-carousel-btn-left {
+  left: 2rem;
+}
+
+.hero-carousel-btn-right {
+  right: 2rem;
+}

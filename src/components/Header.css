@@ -1,0 +1,217 @@
+/* ==================== HEADER (Header.jsx) ==================== */
+
+header {
+  width: 100%;
+  max-width: 100%;
+  background-color: rgba(255, 255, 255);
+  height: 11vh;
+  margin: 0;
+  padding: 1rem 0 1.5rem 0;
+  display: grid;
+  grid-template-columns: 15% 70% 15%;
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  transition: 0.3s;
+}
+
+#logo {
+  max-width: 150px;
+  margin: auto;
+  margin-left: 1rem;
+}
+#logo-div {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#header-contact-container {
+  height: 10vh;
+  width: 100%;
+}
+
+#enrollButton {
+  padding: 1em 1.5em;
+  color: #ffffff;
+  background-color: rgb(255, 89, 0);
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+  border-radius: 40px;
+  text-decoration: none;
+  transition: all 0.2s;
+  border: none;
+  font-weight: 600;
+  margin: auto;
+}
+
+#enrollButton:hover {
+  background-color: #d54b00ff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3),
+    0 2px 4px -2px rgba(0, 0, 0, 0.4);
+}
+
+#demobutton {
+  padding: 0.75em 1em;
+  /* max-height: 5vh; */
+  color: #ffffff;
+  background-color: rgb(255, 89, 0);
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+  border-radius: 40px;
+  text-decoration: none;
+  text-align: center;
+  transition: all 0.2s;
+  max-width: 60%;
+  border: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin: auto;
+}
+
+#demobutton:hover {
+  background-color: #d54b00ff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3),
+    0 2px 4px -2px rgba(0, 0, 0, 0.4);
+}
+
+.contact-info-container {
+  display: flex;
+  width: 100%;
+  gap: 0px;
+  padding: 5px;
+  justify-content: space-evenly;
+}
+
+.header-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+@media (max-width: 768px) {
+  #demobutton {
+    font-size: 0.7rem;
+    padding: 1em 1.5em;
+  }
+}
+
+@media (max-width: 1025px) {
+  .header-contact-item {
+    flex-direction: column;
+  }
+}
+
+.contact-icon {
+  color: var(--primary-color);
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.contact-label {
+  text-align: center;
+  border-bottom: 1px solid var(--text-light);
+  font-weight: bold;
+  color: var(--text-light);
+  margin-bottom: 2px;
+}
+
+.contact-value a {
+  color: var(--text-light);
+}
+
+.menu {
+  display: flex;
+  border-radius: 2rem;
+  position: absolute;
+  left: 50%;
+  bottom: -4.5vh;
+  transform: translateX(-50%);
+  height: 8vh;
+  width: 65%;
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  box-shadow: 0 0px 6px rgba(0, 0, 0, 0.4),
+    0 0 8px rgba(255, 255, 255, 0.4) inset;
+  align-items: center;
+  background-color: rgba(255, 255, 255);
+  cursor: pointer;
+  overflow: hidden;
+  justify-content: space-evenly;
+}
+
+.menuLinks {
+  position: relative;
+  display: inline-block;
+  padding: 10px 20px;
+  text-decoration: none;
+  color: var(--text-light);
+  font-weight: bold;
+}
+
+.menuLinks::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transform: translateY(120%);
+  border-radius: 50px;
+  background: radial-gradient(
+    rgba(255, 255, 255, 0.6) 60%,
+    rgba(143, 143, 143, 0.18)
+  );
+  transition: transform 0.1s ease-in;
+  z-index: 1;
+}
+
+.menuLinks:hover::after {
+  transform: translateY(0);
+  box-shadow: 0 0 10px gray;
+}
+
+.menuLinks span {
+  position: relative;
+  z-index: 10;
+}
+
+.menuLinks:hover {
+  background-size: 200% 200%;
+}
+
+.burger-menu {
+  background-color: white;
+  border: 0;
+  display: none;
+  flex-direction: column;
+  margin: auto;
+  gap: 6px;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+.burger-bar {
+  width: 30px;
+  height: 3px;
+  background-color: var(--text-light);
+  transition: all 0.3s ease;
+  border-radius: 2px;
+}
+
+.burger-menu.active .burger-bar:nth-child(1) {
+  transform: translateY(9px) rotate(45deg);
+}
+
+.burger-menu.active .burger-bar:nth-child(2) {
+  opacity: 0;
+}
+
+.burger-menu.active .burger-bar:nth-child(3) {
+  transform: translateY(-9px) rotate(-45deg);
+}
